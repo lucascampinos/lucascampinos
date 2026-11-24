@@ -60,3 +60,4 @@
 Para trocar uma ideia sobre código, IA ou segurança:
 
 [![Email](https://img.shields.io/badge/Email-lucascampinosgithub%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:lucascampinosgithub@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas%20Oliveira-0A66C2?style=flat-square)](https://www.linkedin.com/in/lucas-oliveira-366b4b451/)
